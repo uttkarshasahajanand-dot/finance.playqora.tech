@@ -1,1 +1,1 @@
-No Content: https://quizvexa.com/games/sandsortpuzzle/sw.js
+No Content: https://playqora.tech/games/sandsortpuzzle/sw.js

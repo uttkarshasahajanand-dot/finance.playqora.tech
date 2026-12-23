@@ -5,7 +5,7 @@ let interstitialSlot;
 googletag.cmd.push(() => {
   // Define a web interstitial ad slot.
   interstitialSlot = googletag.defineOutOfPageSlot(
-    "/23396527670/quizvexa.com_d2",
+    "/23396527670/playqora.tech_d2",
     googletag.enums.OutOfPageFormat.INTERSTITIAL,
   );
 

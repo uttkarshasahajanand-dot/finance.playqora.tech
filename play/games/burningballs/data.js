@@ -1,1 +1,1 @@
-No Content: https://quizvexa.com/games/burningballs/data.js
+No Content: https://playqora.tech/games/burningballs/data.js

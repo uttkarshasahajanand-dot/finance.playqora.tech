@@ -2,7 +2,7 @@ window.googletag = window.googletag || { cmd: [] };
 googletag.cmd.push(function () {
   googletag
     .defineSlot(
-      "23396527670/quizvexa.com_d1",
+      "23396527670/playqora.tech_d1",
       [
         [300, 250], [300, 600], [320, 480], [336, 280]
       ],

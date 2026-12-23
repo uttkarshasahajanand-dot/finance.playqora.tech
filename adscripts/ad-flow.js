@@ -1,5 +1,5 @@
 /* =============================================================================
- *  ADS — CLICK FLOW   (finance.quizvexa.com)
+ *  ADS — CLICK FLOW   (finance.playqora.tech)
  *  ---------------------------------------------------------------------------
  *  Full-page loader is config-controlled and currently disabled for all flows.
  *  Footer links are excluded (no loader, no ads).

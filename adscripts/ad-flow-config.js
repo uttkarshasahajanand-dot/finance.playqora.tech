@@ -1,5 +1,5 @@
 /* =============================================================================
- *  AD FLOW CONFIG  —  finance.quizvexa.com
+ *  AD FLOW CONFIG  —  finance.playqora.tech
  *  ---------------------------------------------------------------------------
  *  Loader: disabled for every visitor and page.
  *  Footer links are excluded (no loader, no ads).
@@ -16,9 +16,9 @@
  *    click 2,3,5,6… : loader -> interstitial -> destination
  * ========================================================================== */
 window.SITE = window.SITE || {
-  host: 'finance.quizvexa.com',
+  host: 'finance.playqora.tech',
   gamNetworkCode: '23396527670',
-  adDomain: 'quizvexa.com',
+  adDomain: 'playqora.tech',
   adsEnabled: true,
   adFlowEnabled: true,
 

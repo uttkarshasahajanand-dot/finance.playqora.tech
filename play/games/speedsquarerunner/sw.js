@@ -1,1 +1,1 @@
-No Content: https://quizvexa.com/games/speedsquarerunner/sw.js
+No Content: https://playqora.tech/games/speedsquarerunner/sw.js

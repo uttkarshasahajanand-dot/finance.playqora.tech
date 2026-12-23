@@ -1,1 +1,1 @@
-No Content: https: //quizvexa.com/games/dragonfish/js/GameApi.js
+No Content: https: //playqora.tech/games/dragonfish/js/GameApi.js

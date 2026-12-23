@@ -1,1 +1,1 @@
-No Content: https://quizvexa.com/games/rollingcubeadvantures/data.js
+No Content: https://playqora.tech/games/rollingcubeadvantures/data.js

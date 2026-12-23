@@ -1,5 +1,5 @@
 /* =============================================================================
- *  AD FLOW — HEAD  (finance.quizvexa.com)
+ *  AD FLOW — HEAD  (finance.playqora.tech)
  *  ---------------------------------------------------------------------------
  *  UTM / app visitor detection + out-of-page interstitial slot for the click
  *  flow. Does NOT define or refresh any display / banner slots — those stay

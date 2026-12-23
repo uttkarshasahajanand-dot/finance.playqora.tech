@@ -2,11 +2,11 @@
   const domain = location.hostname.replace("www.", "");
 
   const site = {
-        "d1": "/23396527670/quizvexa.com_d1",
-        "d2": "/23396527670/quizvexa.com_d2",
-        "d3": "/23396527670/quizvexa.com_d3",
-        "reward": "/23396527670/quizvexa.com_reward",
-        "inter": "/23396527670/quizvexa.com_inter",
+        "d1": "/23396527670/playqora.tech_d1",
+        "d2": "/23396527670/playqora.tech_d2",
+        "d3": "/23396527670/playqora.tech_d3",
+        "reward": "/23396527670/playqora.tech_reward",
+        "inter": "/23396527670/playqora.tech_inter",
         "gtag": "G-4R2W0RNNG5",
         "conversion": "AW-18079014570/upnmCNrBq5kcEKq936xD",
         "gam": "AW-18079014570"

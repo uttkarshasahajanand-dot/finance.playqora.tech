@@ -1,1 +1,1 @@
-No Content: https: //quizvexa.com/games/bemillionaire/sw.js
+No Content: https: //playqora.tech/games/bemillionaire/sw.js

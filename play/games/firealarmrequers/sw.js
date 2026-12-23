@@ -1,1 +1,1 @@
-No Content: https://quizvexa.com/games/firealarmrequers/sw.js
+No Content: https://playqora.tech/games/firealarmrequers/sw.js
