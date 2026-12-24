@@ -114,7 +114,7 @@ border-bottom:1px solid rgba(255,255,255,0.1);
 
 <ul class="footer_text">
 
-<img   src="./game_logo/game_logo.png">
+<img   src="/assets/images/footer3_logo.png">
 
 <li><a href="/play">Home</a></li>
 
@@ -189,7 +189,7 @@ customElements.define('footer-component', footer);
 //       flex-wrap: wrap; ">
           
 //           <div id="game_logo"  style="width: 30%;align-items: center;display:block;" >
-//         <img src="./game_logo/game_logo.png" >
+//         <img src="/assets/images/footer3_logo.png" >
 //       </div>
 //         <div  style="width: 30%;text-align:justify;" id="footer_content"><br/>
 //           <b>finance.playqora.tech</b>
